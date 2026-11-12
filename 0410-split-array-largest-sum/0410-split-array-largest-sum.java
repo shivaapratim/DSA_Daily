@@ -1,26 +1,26 @@
 class Solution {
-
-    public int check(int[] nums, int mid, int k){
+    
+    public int check(int[]nums, int mid, int k){
         int studentCnt=1;
-        int sum=0;
+        int pagesRead=0;
         for(int i=0; i<nums.length; i++){
-            if(sum+nums[i]>mid){
+            if(pagesRead+nums[i]>mid){
                 studentCnt++;
-                sum=nums[i];
+                pagesRead=nums[i];
             }
             else{
-                sum+=nums[i];
+                pagesRead+=nums[i];
             }
+
         }
         return studentCnt<=k ? 1 : 0;
     }
 
     public int splitArray(int[] nums, int k) {
-        int low = Arrays.stream(nums).max().getAsInt();
-;
-        int high= Arrays.stream(nums).sum();
+        int low = Arrays.stream(nums).max().getAsInt(); // maximum value 
+        int high= Arrays.stream(nums).sum(); // sum of whole array
         int ans=low;
-        
+
         while(low<=high){
             int mid= (low+high)/2;
 
@@ -31,6 +31,7 @@ class Solution {
             else{
                 low=mid+1;
             }
+
         }
         return ans;
     }
