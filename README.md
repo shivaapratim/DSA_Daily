@@ -22,6 +22,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/shivaapratim/DSA_Daily/tree/main/0146-lru-cache/) | Medium |
+| [0206-reverse-linked-list](https://github.com/shivaapratim/DSA_Daily/tree/main/0206-reverse-linked-list/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -322,4 +323,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/shivaapratim/DSA_Daily/tree/main/0070-climbing-stairs/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/shivaapratim/DSA_Daily/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
