@@ -25,6 +25,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shivaapratim/DSA_Daily/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/shivaapratim/DSA_Daily/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/shivaapratim/DSA_Daily/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
+| [0061-rotate-list](https://github.com/shivaapratim/DSA_Daily/tree/main/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/shivaapratim/DSA_Daily/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/shivaapratim/DSA_Daily/tree/main/0146-lru-cache/) | Medium |
 | [0206-reverse-linked-list](https://github.com/shivaapratim/DSA_Daily/tree/main/0206-reverse-linked-list/) | Easy |
@@ -207,6 +208,7 @@
 | [0015-3sum](https://github.com/shivaapratim/DSA_Daily/tree/main/0015-3sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shivaapratim/DSA_Daily/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivaapratim/DSA_Daily/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0061-rotate-list](https://github.com/shivaapratim/DSA_Daily/tree/main/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/shivaapratim/DSA_Daily/tree/main/0141-linked-list-cycle/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/shivaapratim/DSA_Daily/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/shivaapratim/DSA_Daily/tree/main/0349-intersection-of-two-arrays/) | Easy |
