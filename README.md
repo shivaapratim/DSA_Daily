@@ -54,6 +54,7 @@
 | [0198-house-robber](https://github.com/shivaapratim/DSA_Daily/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/shivaapratim/DSA_Daily/tree/main/0200-number-of-islands/) | Medium |
 | [0217-contains-duplicate](https://github.com/shivaapratim/DSA_Daily/tree/main/0217-contains-duplicate/) | Easy |
+| [0239-sliding-window-maximum](https://github.com/shivaapratim/DSA_Daily/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0322-coin-change](https://github.com/shivaapratim/DSA_Daily/tree/main/0322-coin-change/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/shivaapratim/DSA_Daily/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/shivaapratim/DSA_Daily/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -287,6 +288,7 @@
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/shivaapratim/DSA_Daily/tree/main/0239-sliding-window-maximum/) | Hard |
 | [1094-car-pooling](https://github.com/shivaapratim/DSA_Daily/tree/main/1094-car-pooling/) | Medium |
 | [2233-maximum-product-after-k-increments](https://github.com/shivaapratim/DSA_Daily/tree/main/2233-maximum-product-after-k-increments/) | Medium |
 ## Simulation
@@ -304,6 +306,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shivaapratim/DSA_Daily/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0239-sliding-window-maximum](https://github.com/shivaapratim/DSA_Daily/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/shivaapratim/DSA_Daily/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/shivaapratim/DSA_Daily/tree/main/0904-fruit-into-baskets/) | Medium |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/shivaapratim/DSA_Daily/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
@@ -314,6 +317,7 @@
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/shivaapratim/DSA_Daily/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0387-first-unique-character-in-a-string](https://github.com/shivaapratim/DSA_Daily/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |
@@ -346,4 +350,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/shivaapratim/DSA_Daily/tree/main/0141-linked-list-cycle/) | Easy |
+## Monotonic Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/shivaapratim/DSA_Daily/tree/main/0239-sliding-window-maximum/) | Hard |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/shivaapratim/DSA_Daily/tree/main/0239-sliding-window-maximum/) | Hard |
 <!---LeetCode Topics End-->
