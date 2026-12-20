@@ -1,28 +1,32 @@
 class Solution {
 public:
     vector<int> maxSlidingWindow(vector<int>& nums, int k) {
-        map<int,int>mp;
-        vector<int>arr;
+        int n = nums.size();
+        int head = -1;
+        int tail = 0;
 
-        int i=0; int j=0;
-        //Explicit
-        while (j < k) {
-            mp[nums[j]]++;
-            j++;
-        }
-        arr.push_back(mp.rbegin()->first);
+        deque<int> dq;
+        vector<int> ans;
 
-        while(j<nums.size()){
-            mp[nums[j]]++;
-            
-            mp[nums[i]]--;
-            if(mp[nums[i]]==0){
-                mp.erase(nums[i]);
+        while(tail <= n - k) {
+
+            while(head + 1 < tail + k) {
+                head++;
+
+                while(!dq.empty() && nums[dq.back()] <= nums[head])
+                    dq.pop_back();
+
+                dq.push_back(head);
             }
-            arr.push_back(mp.rbegin()->first);
-            i++;
-            j++;
+
+            ans.push_back(nums[dq.front()]);
+
+            if(dq.front() == tail)
+                dq.pop_front();
+
+            tail++;
         }
-        return arr;
+
+        return ans;
     }
 };
