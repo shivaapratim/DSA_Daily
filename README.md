@@ -51,6 +51,7 @@
 | [0073-set-matrix-zeroes](https://github.com/shivaapratim/DSA_Daily/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shivaapratim/DSA_Daily/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0134-gas-station](https://github.com/shivaapratim/DSA_Daily/tree/main/0134-gas-station/) | Medium |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/shivaapratim/DSA_Daily/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0198-house-robber](https://github.com/shivaapratim/DSA_Daily/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/shivaapratim/DSA_Daily/tree/main/0200-number-of-islands/) | Medium |
 | [0217-contains-duplicate](https://github.com/shivaapratim/DSA_Daily/tree/main/0217-contains-duplicate/) | Easy |
@@ -266,6 +267,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/shivaapratim/DSA_Daily/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/shivaapratim/DSA_Daily/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/shivaapratim/DSA_Daily/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0704-binary-search](https://github.com/shivaapratim/DSA_Daily/tree/main/0704-binary-search/) | Easy |
